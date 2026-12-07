@@ -1,54 +1,63 @@
-# Olá, eu sou o Gabriel 
+# Olá, eu sou o Gabriel Cáceres Teixeira
 
-Desenvolvedor de Software em formação pelo **Ensino Médio Técnico em Desenvolvimento de Sistemas** com forte base em **lógica, matemática aplicada e pesquisa científica**.
+**Estudante de Desenvolvimento de Sistemas | Python | Machine Learning | Backend Development**
 
-Recentemente participei do programa internacional **Ganhando o Mundo (Londres - Inglaterra)**, aprimorando comunicação em língua inglesa, adaptabilidade cultural e trabalho em equipe. No desenvolvimento prático, tenho foco na criação de **APIs REST escaláveis, bancos de dados relacionais e interfaces web modernas**.
+Estudante técnico em Desenvolvimento de Sistemas, com interesse em Inteligência Artificial, Ciência de Dados, Machine Learning e desenvolvimento de software. Tenho experiência prática desenvolvendo aplicações, estudando algoritmos e implementando modelos de redes neurais. Sou autodidata, gosto de compreender profundamente os fundamentos matemáticos e computacionais das tecnologias que utilizo e estou constantemente desenvolvendo novos projetos para consolidar meus conhecimentos.
 
----
+## Conhecimentos técnicos
 
-### Stack Tecnológica & Habilidades
+### Python e Ciência de Dados
+- Python para desenvolvimento de aplicações e análise de dados.
+- Manipulação, limpeza e exploração de dados com Pandas e NumPy.
+- Visualização de dados com Matplotlib e Seaborn.
+- Análise estatística e interpretação de conjuntos de dados.
+- Implementação de algoritmos e resolução de problemas computacionais.
 
-**Backend & APIs:**
-- **Linguagens & Runtimes:** Node.js, TypeScript, JavaScript
-- **Frameworks:** Express.js
-- **Banco de Dados & ORM:** MySQL, MariaDB, Prisma ORM
-- **Segurança & Arquitetura:** Autenticação JWT, Hashing de Senhas (Bcrypt), API Keys Criptografadas (SHA-256), Validação com Zod/Validator, Rate Limiting e RBAC (Role-Based Access Control)
-- **DevOps & Ferramentas:** Docker, Git, GitHub, Postman, Linux
+### Machine Learning e Deep Learning
+- Fundamentos matemáticos e estatísticos de Statistical Learning.
+- Algoritmos de Machine Learning e aprendizado supervisionado e não supervisionado.
+- Regressão linear, K-Nearest Neighbors (KNN) e outros modelos preditivos.
+- Fundamentos de redes neurais artificiais.
+- Implementação de redes neurais do zero, incluindo Forward Propagation e Backpropagation.
+- Funções de ativação, funções de perda e otimização de modelos.
+- Estudos de arquiteturas de Deep Learning e redes neurais convolucionais (CNNs).
+- Algoritmos genéticos e neuroevolução.
 
-**Frontend:**
-- **Frameworks & UI:** React.js, Vite, Tailwind CSS, Lucide Icons, Context API
-- **Arquitetura Client:** Single Page Application (SPA), Isolamento de estado e armazenamento local seguro
+### Desenvolvimento Backend
+- JavaScript e TypeScript.
+- Desenvolvimento de APIs REST utilizando Node.js e Express.
+- Organização de aplicações com rotas, controllers, services e middlewares.
+- Autenticação e autorização utilizando JWT.
+- Bancos de dados relacionais e SQL.
+- PostgreSQL e MySQL.
+- Prisma ORM.
+- Validação de dados e estruturação de aplicações backend.
 
-**Integrações & Automação:**
-- Webhooks, n8n, Typebot, Chatbots e fluxos automatizados de atendimento
+## Projetos e experiência acadêmica
 
----
+### Projetos de Machine Learning e Deep Learning
+- Desenvolvimento de redes neurais artificiais implementadas do zero em Python.
+- Implementação de uma rede neural para classificação do conjunto de dados MNIST.
+- Estudos práticos de algoritmos de Machine Learning, análise estatística e avaliação de modelos.
+- Desenvolvimento de projetos envolvendo algoritmos genéticos e neuroevolução.
 
-### 🚀 Projeto em Destaque
 
-#### 📋 [Painel de Atendimento — CRM Full-Stack & Automação de Chatbot](https://github.com/SEU_USUARIO/painel-atendimento)
-> *Plataforma full-stack para gerenciamento de atendimentos e transbordo inteligente de chamados de chatbots (n8n/WhatsApp).*
-- **Backend:** Node.js, Express, Prisma ORM, MySQL, Rate Limiting e autenticação com JWT e API Keys (`x-api-key`).
-- **Frontend:** React, TypeScript, Tailwind CSS e Dashboard analítico com métricas em tempo real.
-- **Automação:** API dedicada para integração segura de webhooks com containers Docker e bots externos.
+## Formação acadêmica
 
----
+**Ensino Médio Integrado ao Curso Técnico em Desenvolvimento de Sistemas**
 
-###  Formação & Experiência Acadêmica
+Colégio Cívico-Militar Polivalente Carlos Domingos.
 
--  **Técnico em Desenvolvimento de Sistemas Integrado ao Ensino Médio** *(2025 – 2027)*
--  **Iniciação Científica em Matemática** — *Universidade Estadual de Londrina (UEL)*
-  - Foco em raciocínio analítico, resolução de problemas complexos e fundamentação científica.
-- 🌍 **Intercâmbio Internacional — Programa Ganhando o Mundo** *(Londres, Inglaterra)*
-  - Vivência multicultural e desenvolvimento de fluência na língua inglesa.
+Previsão de conclusão: 2027.
 
----
+## Idiomas
 
-###  Idiomas
-- **Português:** Nativo
-- **Inglês:** Fluente / Avançado (Vivência internacional no Reino Unido)
+- **Português:** Nativo.
+- **Inglês:** Avançado — experiência internacional de intercâmbio acadêmico em Stamford, Inglaterra, pelo programa Ganhando o Mundo (2026). Avaliação TOEIC.
 
----
+## Interesses
+
+Inteligência Artificial, Machine Learning, Deep Learning, Ciência de Dados, Engenharia de Software, Matemática Aplicada e desenvolvimento de sistemas.
 
 ###  Como falar comigo:
 - **LinkedIn:** [https://www.linkedin.com/in/gabriel-caceres-teixeira-5b2253418/](https://www.linkedin.com/in/gabriel-caceres-teixeira-5b2253418/)
